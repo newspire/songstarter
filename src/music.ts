@@ -58,8 +58,6 @@ const NOTE_NAMES = ["C", "C♯", "D", "E♭", "E", "F", "F♯", "G", "A♭", "A"
 const SHARP_ORDER = ["F", "C", "G", "D", "A", "E", "B"];
 const FLAT_ORDER = ["B", "E", "A", "D", "G", "C", "F"];
 const NOTE_LETTERS: NoteLetter[] = ["C", "D", "E", "F", "G", "A", "B"];
-const SHARP_Y: Record<string, number> = { F: 17, C: 27.5, G: 13.5, D: 24, A: 34.5, E: 20.5, B: 31 };
-const FLAT_Y: Record<string, number> = { B: 31, E: 20.5, A: 34.5, D: 24, G: 38, C: 27.5, F: 41.5 };
 const LETTER_INDEX: Record<NoteLetter, number> = { C: 0, D: 1, E: 2, F: 3, G: 4, A: 5, B: 6 };
 const NATURAL_SEMITONES: Record<NoteLetter, number> = { C: 0, D: 2, E: 4, F: 5, G: 7, A: 9, B: 11 };
 
@@ -183,16 +181,6 @@ export function getPreferredNoteSpelling(
     };
   }
   return { letter: choice.letter, octave: choice.octave, accidental: choice.accidental };
-}
-
-export function keySignatureMarks(signature: number): { note: string; y: number; symbol: string }[] {
-  const order = signature >= 0 ? SHARP_ORDER : FLAT_ORDER;
-  const positions = signature >= 0 ? SHARP_Y : FLAT_Y;
-  return order.slice(0, Math.abs(signature)).map((note) => ({
-    note,
-    y: positions[note],
-    symbol: signature >= 0 ? "♯" : "♭"
-  }));
 }
 
 export function staffPosition(

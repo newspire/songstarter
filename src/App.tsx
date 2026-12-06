@@ -1,6 +1,7 @@
 import { useEffect, useRef, useState } from "react";
 import type { ChangeEvent, FormEvent, ReactNode } from "react";
 import QRCode from "qrcode";
+import keySignatures from "./key-signatures.svg";
 import {
   describeNote,
   formatShift,
@@ -8,7 +9,6 @@ import {
   getKeyOption,
   getNoteChoices,
   getPreferredNoteSpelling,
-  keySignatureMarks,
   noteName,
   staffPosition,
   tonicMidi,
@@ -23,7 +23,6 @@ const BACKUP_FORMAT = "song-starter-backup";
 const BACKUP_VERSION = 1;
 const SONG_SHARE_VERSION = 1;
 const WEBSITE_URL = "https://newspire.github.io/songstarter/";
-const FLAT_GLYPH_NUDGE = -3;
 type RestoreMode = "replace" | "merge";
 
 interface StoredDataResult {
@@ -311,29 +310,12 @@ function makeId(): string {
 }
 
 function KeySignatureGraphic({ signature }: { signature: number }) {
-  const marks = keySignatureMarks(signature);
   return (
-    <svg
+    <span
       className="key-signature"
-      viewBox="0 0 88 68"
-      role="img"
-      aria-label={signature === 0 ? "No sharps or flats" : `${Math.abs(signature)} ${signature > 0 ? "sharps" : "flats"}`}
-    >
-      {[17, 24, 31, 38, 45].map((y) => (
-        <line key={y} x1="5" x2="83" y1={y} y2={y} className="staff-line" />
-      ))}
-      {marks.map((mark, index) => (
-        <text
-          key={mark.note}
-          x={14 + index * 9}
-          y={mark.y + (mark.symbol === "♭" ? FLAT_GLYPH_NUDGE : 0)}
-          dominantBaseline="middle"
-          className="signature-mark"
-        >
-          {mark.symbol}
-        </text>
-      ))}
-    </svg>
+      aria-hidden="true"
+      style={{ backgroundImage: `url("${keySignatures}")`, backgroundPosition: `0 ${((signature + 7) / 14) * 100}%` }}
+    />
   );
 }
 

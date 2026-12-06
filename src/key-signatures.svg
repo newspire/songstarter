@@ -1,0 +1,36 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 88 1020">
+  <defs>
+    <path id="staff" d="M5 17H83M5 24H83M5 31H83M5 38H83M5 45H83" fill="none" stroke="#b8c0b9"/>
+    <path id="sharp" d="M-2.8-10h1.3v6.2l3.2-.8V-11H3v6l1.8-.5v2.3L3-2.7v4l1.8-.5v2.3L3 3.6V10H1.7V3.9l-3.2.8V11h-1.3V5l-1.8.5V3.2l1.8-.5v-4l-1.8.5v-2.3l1.8-.5zm1.3 8v4l3.2-.8v-4z" fill="#39483f"/>
+    <path id="flat" d="M-2.5-15h1.5v12.4C.2-4 1.5-4.8 2.8-4.8 4.7-4.8 5-3.3 4.2-1.3 3.4.6 1.1 2.5-2.5 4zm1.5 1.9v15C1.4.5 2.8-.9 3.1-2.1c.3-1.2-.2-1.5-1-1.3C.9-3.1-.1-2.2-1-1.1z" fill="#39483f"/>
+    <g id="sharp1"><use href="#sharp" x="14" y="17"/></g>
+    <g id="sharp2"><use href="#sharp1"/><use href="#sharp" x="23" y="27.5"/></g>
+    <g id="sharp3"><use href="#sharp2"/><use href="#sharp" x="32" y="13.5"/></g>
+    <g id="sharp4"><use href="#sharp3"/><use href="#sharp" x="41" y="24"/></g>
+    <g id="sharp5"><use href="#sharp4"/><use href="#sharp" x="50" y="34.5"/></g>
+    <g id="sharp6"><use href="#sharp5"/><use href="#sharp" x="59" y="20.5"/></g>
+    <g id="sharp7"><use href="#sharp6"/><use href="#sharp" x="68" y="31"/></g>
+    <g id="flat1"><use href="#flat" x="14" y="31"/></g>
+    <g id="flat2"><use href="#flat1"/><use href="#flat" x="23" y="20.5"/></g>
+    <g id="flat3"><use href="#flat2"/><use href="#flat" x="32" y="34.5"/></g>
+    <g id="flat4"><use href="#flat3"/><use href="#flat" x="41" y="24"/></g>
+    <g id="flat5"><use href="#flat4"/><use href="#flat" x="50" y="38"/></g>
+    <g id="flat6"><use href="#flat5"/><use href="#flat" x="59" y="27.5"/></g>
+    <g id="flat7"><use href="#flat6"/><use href="#flat" x="68" y="41.5"/></g>
+  </defs>
+  <g><use href="#staff"/><use href="#flat7"/></g>
+  <g transform="translate(0 68)"><use href="#staff"/><use href="#flat6"/></g>
+  <g transform="translate(0 136)"><use href="#staff"/><use href="#flat5"/></g>
+  <g transform="translate(0 204)"><use href="#staff"/><use href="#flat4"/></g>
+  <g transform="translate(0 272)"><use href="#staff"/><use href="#flat3"/></g>
+  <g transform="translate(0 340)"><use href="#staff"/><use href="#flat2"/></g>
+  <g transform="translate(0 408)"><use href="#staff"/><use href="#flat1"/></g>
+  <g transform="translate(0 476)"><use href="#staff"/></g>
+  <g transform="translate(0 544)"><use href="#staff"/><use href="#sharp1"/></g>
+  <g transform="translate(0 612)"><use href="#staff"/><use href="#sharp2"/></g>
+  <g transform="translate(0 680)"><use href="#staff"/><use href="#sharp3"/></g>
+  <g transform="translate(0 748)"><use href="#staff"/><use href="#sharp4"/></g>
+  <g transform="translate(0 816)"><use href="#staff"/><use href="#sharp5"/></g>
+  <g transform="translate(0 884)"><use href="#staff"/><use href="#sharp6"/></g>
+  <g transform="translate(0 952)"><use href="#staff"/><use href="#sharp7"/></g>
+</svg>

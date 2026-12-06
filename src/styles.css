@@ -1015,20 +1015,16 @@ summary:focus-visible {
 }
 
 .key-signature {
+  display: block;
   width: 64px;
   height: 48px;
-  overflow: visible;
+  background-repeat: no-repeat;
+  background-size: 100% 1500%;
 }
 
 .staff-line {
   stroke: #b8c0b9;
   stroke-width: 1;
-}
-
-.signature-mark {
-  fill: #39483f;
-  font-family: "Segoe UI Symbol", "Noto Music", serif;
-  font-size: 25px;
 }
 
 .selection-summary {
